@@ -1,0 +1,13 @@
+{
+  "name": "Garbage Unity Tools",
+  "author": "GARBAGECAN",
+  "url": "https://HiGaKeN.github.io/Garbage_Unity_Tools/index.json",
+  "id": "com.garbagecan.unity-tools.listing",
+  "description": "Unity Editor tools by GARBAGECAN.",
+  "infoLink": {
+    "url": "https://github.com/HiGaKeN/Garbage_Unity_Tools",
+    "text": "View on GitHub"
+  },
+  "bannerUrl": "",
+  "packages": []
+}
